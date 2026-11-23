@@ -1,0 +1,29 @@
+PEXELS VIDEO STUDIO - MODEL LICENSE NOTICE
+
+1. GOOGLE SIGLIP
+Model: google/siglip-base-patch16-224
+Revision: 7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed
+License: Apache License 2.0
+Source: https://huggingface.co/google/siglip-base-patch16-224
+
+2. META DINOV2
+Model: facebook/dinov2-base
+Revision: f9e44c814b77203eaa57a6bdbbd535f21ede1415
+License: Apache License 2.0
+Source: https://huggingface.co/facebook/dinov2-base
+
+3. AEGIS VIDEO DETECTOR
+Model: MusapYildiz/aegis-video-detector
+Revision: 95b71346cec650165e6ad3fb20ed9e80f4b6702a
+License: MIT
+Source: https://huggingface.co/MusapYildiz/aegis-video-detector
+Code: https://github.com/MusapYildiz/ai_video_detection_benchmark
+
+Included license texts:
+APACHE_LICENSE_2.0.txt
+AEGIS_MIT_LICENSE.txt
+
+Additional third-party dependencies may have separate
+license, copyright, NOTICE, and redistribution requirements.
+
+This document does not replace those requirements.

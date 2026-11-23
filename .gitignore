@@ -1,0 +1,76 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# AI models
+models/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.bin
+
+# Downloaded videos
+downloads/
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Frontend dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*secret*
+*credentials*
+*api_key*
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local application backups
+backups/
+
+# Bundled FFmpeg executables
+bin/
+
+# Previous source versions
+*.before_unicode_fix.py
+
+
+# Previous frontend build backup
+frontend/dist_before_windows_text_update/
+
+
+# Historical source backups
+*.before_*
+
+
+# Development and image backups
+*.bak_debug
+*.manual_backup
+*.backup.jpg
+*.previous.jpg
+*_previous.jpg
+

@@ -1,0 +1,33 @@
+FFMPEG THIRD-PARTY SOFTWARE NOTICE
+
+Component: FFmpeg and FFprobe
+Build: 9.1-essentials_build-www.gyan.dev
+Platform: Windows x64
+Distribution: Static executable binaries
+Declared license: GNU GPL version 3
+
+Binary provider:
+https://www.gyan.dev/ffmpeg/builds/
+
+Upstream FFmpeg source reference:
+https://github.com/FFmpeg/FFmpeg/commit/74e4393595
+
+Included documentation:
+FFMPEG_LICENSE.txt
+FFMPEG_README.txt
+
+IMPORTANT COMPLIANCE STATUS
+
+The upstream source reference identifies an FFmpeg revision.
+It has NOT been verified as the complete corresponding source
+for the distributed static binaries.
+
+Third-party library sources, build scripts, configuration,
+and applicable redistribution obligations remain to be verified.
+
+This notice is informational only. It does not replace
+the obligation to provide complete corresponding source
+or satisfy other applicable license conditions.
+
+Redistribution compliance status: PENDING VERIFICATION.
+Do not treat this notice as confirmation of GPL compliance.
