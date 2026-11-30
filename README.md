@@ -2,6 +2,8 @@
 
 **AI-Powered Stock Video Discovery, Analysis & Download for Windows**
 
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20Portable-blue?style=for-the-badge&logo=windows)](https://github.com/waybe123/Pexels-Video-Studio/releases/latest)
+
 Pexels Video Studio is a Windows desktop application for discovering, analyzing, reviewing, and downloading stock footage from Pexels using GPU-accelerated AI.
 
 ## Features
@@ -37,15 +39,29 @@ Pexels Video Studio is a Windows desktop application for discovering, analyzing,
 
 Tested on Windows 11 with an NVIDIA RTX 3060 Laptop GPU (6 GB VRAM). Other hardware configurations have not been independently verified.
 
+
 ## Windows Portable Installation
 
-1. Obtain and extract the complete Windows Portable archive.
-2. Keep all bundled folders alongside the executable.
-3. Launch Pexels Video Studio.exe.
-4. Enter your Pexels API key.
-5. Choose a category and begin searching.
+1. Visit the [Releases page](https://github.com/waybe123/Pexels-Video-Studio/releases/latest).
+2. Download all three Windows Portable archive parts:
+   - `Pexels-Video-Studio-Windows-Portable.zip.001`
+   - `Pexels-Video-Studio-Windows-Portable.zip.002`
+   - `Pexels-Video-Studio-Windows-Portable.zip.003`
+3. Place all three files in the same folder.
+4. Extract only the `.zip.001` file using 7-Zip or a compatible version of WinRAR. The remaining parts will be read automatically.
+5. Extract the application to a local directory with an ASCII-only path, such as `C:\PexelsStudio`.
+6. Keep all bundled folders alongside the executable.
+7. Launch `Pexels Video Studio.exe`.
+8. Enter your Pexels API key.
+9. Choose a category and begin searching.
 
-Do not move the executable outside its extracted application folder.
+### Important Notes
+
+- Do not download the Source code archives unless you intend to build the application yourself.
+- Do not extract the archive parts individually.
+- Do not move the executable outside its extracted application folder.
+- Avoid OneDrive directories and paths containing non-ASCII characters, as they may cause AI model loading errors.
+- No separate Python, Node.js, or FFmpeg installation is intended for the portable distribution.
 
 ## Project Structure
 
