@@ -2,9 +2,11 @@
 
 **AI-Powered Stock Video Discovery, Analysis & Download for Windows**
 
-[![Download Part 1](https://img.shields.io/badge/Download-Part%201-blue?style=for-the-badge&logo=windows)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels-Video-Studio-Windows-Portable.zip.001)
-[![Download Part 2](https://img.shields.io/badge/Download-Part%202-blue?style=for-the-badge&logo=windows)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels-Video-Studio-Windows-Portable.zip.002)
-[![Download Part 3](https://img.shields.io/badge/Download-Part%203-blue?style=for-the-badge&logo=windows)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels-Video-Studio-Windows-Portable.zip.003)
+[![Download Part 1](https://img.shields.io/badge/DOWNLOAD%20PART%201-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels-Video-Studio-Windows-Portable.zip.001)
+&nbsp;
+[![Download Part 2](https://img.shields.io/badge/DOWNLOAD%20PART%202-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels-Video-Studio-Windows-Portable.zip.002)
+&nbsp;
+[![Download Part 3](https://img.shields.io/badge/DOWNLOAD%20PART%203-E67E22?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels-Video-Studio-Windows-Portable.zip.003)
 
 **Windows Portable v1.0.0 — Download all three parts (approximately 4.5 GB).**
 
