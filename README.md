@@ -2,7 +2,11 @@
 
 **AI-Powered Stock Video Discovery, Analysis & Download for Windows**
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows%20Portable-blue?style=for-the-badge&logo=windows)](https://github.com/waybe123/Pexels-Video-Studio/releases/latest)
+[![Download Part 1](https://img.shields.io/badge/Download-Part%201-blue?style=for-the-badge&logo=windows)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels-Video-Studio-Windows-Portable.zip.001)
+[![Download Part 2](https://img.shields.io/badge/Download-Part%202-blue?style=for-the-badge&logo=windows)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels-Video-Studio-Windows-Portable.zip.002)
+[![Download Part 3](https://img.shields.io/badge/Download-Part%203-blue?style=for-the-badge&logo=windows)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels-Video-Studio-Windows-Portable.zip.003)
+
+**Windows Portable v1.0.0 — Download all three parts (approximately 4.5 GB).**
 
 Pexels Video Studio is a Windows desktop application for discovering, analyzing, reviewing, and downloading stock footage from Pexels using GPU-accelerated AI.
 
