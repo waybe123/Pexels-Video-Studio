@@ -1,0 +1,17 @@
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+requests
+python-dotenv
+pydantic
+opencv-python-headless
+pillow
+numpy
+scipy
+safetensors
+transformers==4.57.3
+huggingface-hub==0.36.2
+sentencepiece==0.2.3
+protobuf==7.36.2
+timm==1.0.31
+einops==0.8.2
+accelerate==1.16.0
