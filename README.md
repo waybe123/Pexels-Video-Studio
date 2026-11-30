@@ -112,4 +112,16 @@ Third-party models, libraries, FFmpeg binaries, and Pexels footage remain subjec
 
 Windows desktop build tested on an NVIDIA RTX 3060 Laptop GPU. The application includes five video categories, SigLIP analysis, AEGIS authenticity assessment, video review, and download management.
 
+## Third-Party Software
+
+The Windows installer includes unmodified
+7-Zip 26.06 components for archive extraction.
+
+- Copyright (C) 1999-2026 Igor Pavlov.
+- License: GNU LGPL 2.1 or later, BSD 2-Clause,
+  BSD 3-Clause, and applicable unRAR restrictions.
+- Official website: https://www.7-zip.org/
+- Source code: https://www.7-zip.org/download.html
+- License notices: [7-Zip License](licenses/7zip-license.txt)
+
 **Pexels Video Studio - Discover. Analyze. Review. Download.**
