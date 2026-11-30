@@ -15,6 +15,80 @@ app = FastAPI(
 )
 
 
+
+
+
+import os
+import secrets
+import time
+import asyncio
+from urllib.parse import parse_qs
+from fastapi import Request
+from fastapi.responses import HTMLResponse, RedirectResponse, JSONResponse
+
+ACCESS_PASSWORD = os.environ.get("STUDIO_ACCESS_PASSWORD", "")
+SESSION_TOKEN = secrets.token_urlsafe(48)
+SESSION_COOKIE = "studio_session"
+
+@app.middleware("http")
+async def access_protection(request: Request, call_next):
+    if not ACCESS_PASSWORD:
+        return await call_next(request)
+
+    if request.url.path == "/auth/login":
+        return await call_next(request)
+
+    token = request.cookies.get(SESSION_COOKIE, "")
+
+    if secrets.compare_digest(token.encode(), SESSION_TOKEN.encode()):
+        return await call_next(request)
+
+    if request.url.path.startswith("/api/"):
+        return JSONResponse(
+            {"detail": "Authentication required"},
+            status_code=401
+        )
+
+    return RedirectResponse("/auth/login", status_code=303)
+
+
+@app.get("/auth/login")
+async def login_page():
+    return HTMLResponse(
+        (ROOT / "backend" / "login.html").read_text(),
+        headers={"Cache-Control": "no-store"}
+    )
+
+
+@app.post("/auth/login")
+async def login(request: Request):
+    body = await request.body()
+
+    if len(body) > 4096:
+        return HTMLResponse("Invalid request", status_code=400)
+
+    password = parse_qs(body.decode()).get("password", [""])[0]
+
+    if not ACCESS_PASSWORD or not secrets.compare_digest(
+        password.encode(), ACCESS_PASSWORD.encode()
+    ):
+        await asyncio.sleep(2)
+        return HTMLResponse(
+            "Incorrect password. <a href='/auth/login'>Try again</a>",
+            status_code=401
+        )
+
+    response = RedirectResponse("/", status_code=303)
+    response.set_cookie(
+        SESSION_COOKIE,
+        SESSION_TOKEN,
+        httponly=True,
+        secure=True,
+        samesite="strict",
+        max_age=43200
+    )
+    return response
+
 @app.get("/api/health")
 def health():
     return {
