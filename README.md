@@ -110,7 +110,19 @@ For manual portable installation:
 
 Deploy a RunPod GPU Pod with CUDA-enabled PyTorch, Python, Node.js, and npm available.
 
-Expose HTTP port `7860` in the Pod configuration.
+Configure HTTP ports `8888,7860` before deploying the Pod.
+
+- `8888`: JupyterLab and terminal access.
+- `7860`: Pexels Video Studio web interface.
+
+> [!WARNING]
+> Configure the required HTTP ports before deploying your RunPod instance.
+> Editing an existing Pod may recreate its container and cause data loss
+> on temporary container storage.
+>
+> Before changing Pod settings, back up your project, AI models
+> and downloaded videos.
+> Use persistent storage for important files.
 
 ### 2. Clone the Repository
 
