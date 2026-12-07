@@ -1,6 +1,8 @@
 
 # Pexels Video Studio
 
+<img width="1920" height="1765" alt="Pexels-Video-Studio-Picture" src="https://github.com/user-attachments/assets/cc8ce684-c421-4e0c-860d-4fe6cfd9c577" />
+
 **AI-Powered Stock Video Discovery, Analysis & Download for Windows and RunPod**
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/waybe123/Pexels-Video-Studio/releases/download/v1.0.0/Pexels.Video.Studio.Setup.exe)
